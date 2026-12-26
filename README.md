@@ -55,3 +55,7 @@ Open http://127.0.0.1:5000 in your browser.
 ## Project links
 - Demo video: https://drive.google.com/file/d/1rLMX0iis_zOPpN_MgrOJ96x8WVGoXQKM/view?usp=sharing
 - GitHub repository: https://github.com/Amrutadd13/SpendSense-
+
+## Live Demo
+Try SpendSense here:
+https://spendsense-li11.onrender.com
