@@ -1,75 +1,57 @@
-SpendSense — Automated Transaction Categorizer
+# SpendSense — Automated Transaction Categorizer
 
-SpendSense is a lightweight prototype that automatically categorizes financial transactions using simple keyword-based rules.
-It allows users to upload a CSV file or type a single transaction description to receive instant categorization.
-🔗 Demo Video
+SpendSense is a simple, privacy-focused transaction categorization prototype. Enter one transaction or upload a CSV file to categorize expenses using explainable keyword-based rules.
 
-YouTube / Google Drive Link:
-👉 https://drive.google.com/file/d/1rLMX0iis_zOPpN_MgrOJ96x8WVGoXQKM/view?usp=sharing
+## Features
+- Add a transaction with its description and amount.
+- Upload a CSV file and categorize multiple expenses.
+- View total spending, transaction count, and category breakdown.
+- View recent categorized transactions and clear the current session.
+- No database or external categorization API is used.
+- Responsive dashboard for desktop and mobile screens.
 
-🔗 Project Report (PDF)
+## Technology
+- Python and Flask — backend
+- HTML, CSS, and JavaScript — frontend
+- Python CSV module — file processing
+- Keyword matching — current categorization logic
 
-PDF Link:
-👉 https://www.canva.com/design/DAG4vfBAGi4/_u6v7xcGCOeYZs0e3vRfvQ/edit?utm_content=DAG4vfBAGi4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
-🚀 Features
+## CSV format
+Your CSV must include a `description` column. An `amount` column is optional.
 
-Upload CSV and categorize transactions instantly
-
-Single-line text categorization
-
-Simple rules-based prototype
-
-Fully offline (Flask backend)
-
-Clean, responsive UI
-
-🛠 Technology Stack
-
-Python (Flask) — Backend
-
-HTML / CSS — Frontend
-
-Pandas — CSV handling
-
-Keyword Rules — Categorization logic
-
-📊 System Architecture
-User (CSV Upload / Text Input)
-          ↓
-Flask Backend (API: /categorize)
-          ↓
-Categorizer (Keyword Rules)
-          ↓
-Outputs (CSV / JSON / HTML)
-
-📁 Sample CSV Format
+```csv
 description,amount
 Paid Uber to airport,450
 Walmart groceries,1200
 Dominos pizza order,650
+```
 
-▶ How to Run the Project Locally
+A sample file is included as `sample_transactions.csv`.
 
-Create environment
+## Run locally (Windows)
 
+Create and activate a virtual environment:
+
+```bash
 python -m venv venv
-
-
-Activate
-
 .\venv\Scripts\activate
+```
 
+Install dependencies and start the app:
 
-Install
-
+```bash
 pip install -r requirements.txt
-
-
-Run
-
 python app.py
+```
 
+Open http://127.0.0.1:5000 in your browser.
 
-Open
+## Important notes
+- The current prototype uses keyword matching; it is not a trained machine-learning model.
+- Transactions are not saved to a database. The dashboard holds processed entries in the browser until the page is refreshed or cleared.
+- The CSV is sent to the Flask server to be processed, so use trusted local deployment and do not upload sensitive bank statements to a public demo.
+- This is a prototype, not a banking or financial-advice product.
 
-http://127.0.0.1:5000
+## Project links
+- Demo video: https://drive.google.com/file/d/1rLMX0iis_zOPpN_MgrOJ96x8WVGoXQKM/view?usp=sharing
+- GitHub repository: https://github.com/Amrutadd13/SpendSense-
